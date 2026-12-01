@@ -1,0 +1,8 @@
+node_modules/
+.env
+course_*/
+output/
+*.vtt
+*.mp4
+*.part
+.DS_Store
